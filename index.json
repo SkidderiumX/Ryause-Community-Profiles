@@ -1,0 +1,17 @@
+{
+    "schema": 1,
+    "name": "Ryause Community Profiles",
+    "client": "Ryause b1",
+    "mc": "1.8.9",
+    "updated": "2026-12-10",
+    "profiles": [
+        {
+            "file": "Starter",
+            "title": "Starter",
+            "author": "SkidderiumX",
+            "description": "Template profile based on the official Closest setup. Copy this file, rename it, and submit your own.",
+            "mc": "1.8.9",
+            "sha1": "41143ff03ba06af96be52e58de2ea9944f253647"
+        }
+    ]
+}
